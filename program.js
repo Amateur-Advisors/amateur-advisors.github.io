@@ -6,8 +6,8 @@ window.ADVISORS_PROGRAM = {
    "id": "advisors",
    "name": "Amateur Advisors",
    "sha256": [
-    "66dc8f572dd11d51fa48dd5a063b10ec59d1b5b81538a1e04cdcc928ebe8f031",
-    "b18f5a3b7b3d5a1292dd929cd9f2c018dcf32fc2d4a6acfd09e587c21ff90b12"
+    "ed8d62314c54d06c5e4ba3a8afd64b4ef096a36743c0037a295e6e171ef642f0",
+    "66dc8f572dd11d51fa48dd5a063b10ec59d1b5b81538a1e04cdcc928ebe8f031"
    ]
   }
  ]
